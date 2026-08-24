@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="بوابة عربية سريعة للاستعلام عن نتائج الطلبة باستخدام الرقم الجامعي."
+    />
+    <meta name="theme-color" content="#0b315f" />
+    <title>بوابة نتائج الطلبة | كلية الهندسة وتكنولوجيا المعلومات</title>
+    <link rel="icon" href="./public/engineering-faculty-logo.png" type="image/png" />
+    <link rel="stylesheet" href="./app/globals.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="siteShell">
+      <header class="siteHeader">
+        <div class="headerInner">
+          <div class="institutionBlock">
+            <img
+              class="institutionLogo"
+              src="./public/engineering-faculty-logo.png"
+              alt="شعار كلية الهندسة وتكنولوجيا المعلومات"
+            />
+            <div class="institutionText">
+              <strong>كلية الهندسة وتكنولوجيا المعلومات</strong>
+              <span>جامعة الأزهر - غزة</span>
+            </div>
+          </div>
+
+          <span class="institutionDivider" aria-hidden="true"></span>
+
+          <div class="institutionBlock secondaryInstitution">
+            <img
+              class="institutionLogo"
+              src="./public/fateh-youth-logo.png"
+              alt="شعار حركة الشبيبة الفتحاوية"
+            />
+            <div class="institutionText">
+              <strong>حركة الشبيبة الفتحاوية</strong>
+              <span>جامعة الأزهر</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="brandLine" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="serviceHeader">
+        <div class="serviceHeaderInner">
+          <div class="serviceTitle">
+            <span>الخدمات الإلكترونية</span>
+            <h1>نظام نتائج الطلبة</h1>
+          </div>
+          <div class="serviceStatus">
+            <span aria-hidden="true"></span>
+            الخدمة متاحة
+          </div>
+        </div>
+      </section>
+
+      <section class="workspace" id="main-content">
+        <section class="lookupPanel" aria-labelledby="lookup-title">
+          <div class="panelHeading">
+            <span class="sectionCode" aria-hidden="true">01</span>
+            <div>
+              <span class="eyebrow">الاستعلام الإلكتروني</span>
+              <h2 id="lookup-title">الاستعلام عن النتيجة</h2>
+              <p>أدخل رقمك الجامعي كما هو مسجّل في كشف النتائج.</p>
+            </div>
+          </div>
+
+          <form class="lookupForm" id="lookup-form" novalidate>
+            <div class="lookupControls">
+              <div class="fieldGroup">
+                <label for="university-number">الرقم الجامعي</label>
+                <div class="inputWrap">
+                  <input
+                    id="university-number"
+                    name="university-number"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    placeholder="أدخل الرقم الجامعي"
+                    aria-describedby="number-help"
+                  />
+                  <span class="inputBadge" aria-hidden="true">#</span>
+                </div>
+                <small id="number-help">يمكن استخدام الأرقام العربية أو الإنجليزية.</small>
+              </div>
+
+              <button class="submitButton" type="submit">عرض النتيجة</button>
+            </div>
+            <p class="databaseNote">
+              <span aria-hidden="true">✓</span>
+              يتم الاستعلام مباشرة من قاعدة النتائج المعتمدة.
+            </p>
+          </form>
+
+          <div
+            class="resultRegion"
+            id="result-region"
+            aria-live="polite"
+            aria-atomic="true"
+          ></div>
+        </section>
+
+      </section>
+
+      <footer class="footer">
+        <p>© 2026 نظام نتائج الطلبة</p>
+        <p>كلية الهندسة وتكنولوجيا المعلومات | حركة الشبيبة الفتحاوية</p>
+      </footer>
+    </main>
+  </body>
+</html>

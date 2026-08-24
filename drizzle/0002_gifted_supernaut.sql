@@ -1,0 +1,1 @@
+ALTER TABLE `student_results` ADD `course_name` text DEFAULT 'جافا 1.2' NOT NULL;
